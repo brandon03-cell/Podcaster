@@ -268,3 +268,89 @@ a:hover .sidebar__image {
 .content {
     flex: 1;
 }
+
+.summary {
+    padding: 12px 20px;
+    margin-bottom: 24px;
+    background-color: #151c33;
+    border: 1px solid #2c3658;
+    border-radius: 8px;
+    font-size: 1.3rem;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #151c33;
+}
+
+.table__head {
+    background-color: #ffc857;
+    color: #0b1020;
+    text-align: left;
+}
+
+.table th,
+.table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #2c3658;
+}
+
+.table__row:hover {
+    background-color: #2c3658;
+}
+
+.episode__title {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.episode__text {
+    margin-bottom: 16px;
+}
+
+.episode__audio {
+    width: 100%;
+    margin: 24px 0 16px 0;
+}
+
+.episode__credit {
+    color: #aab3cc;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toolbar {
+        flex-wrap: wrap;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .table th,
+    .table td {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+}
