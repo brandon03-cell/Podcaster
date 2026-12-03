@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0b1020;
+    background-image: linear-gradient(rgba(11, 16, 32, 0.85), rgba(11, 16, 32, 0.85)), url("https://res.cloudinary.com/do4k9fww6/image/upload/w_1920/fondo-espacio.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #e8ecf5;
+    font-family: "Inter", sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2 {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+a {
+    color: #ffc857;
+    transition: all 0.2s;
+}
+
+a:hover {
+    color: #ffe19a;
+}
+
+a:active {
+    color: #ffffff;
+}
+
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #ffc857;
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
