@@ -17,10 +17,6 @@ Podcaster/
 ├── episode.html
 ├── css/
 │   └── styles.css
-├── screenshots/
-│   ├── index.png
-│   ├── podcast.png
-│   └── episode.png
 └── README.md
 ```
 
@@ -30,11 +26,11 @@ Open `index.html` in Chrome, or use the Live Server extension in VS Code.
 
 ## Screenshots
 
-![Home](screenshots/index.png)
+![Home](https://res.cloudinary.com/do4k9fww6/image/upload/v1796335965/index.png)
 
-![Podcast](screenshots/podcast.png)
+![Podcast](https://res.cloudinary.com/do4k9fww6/image/upload/v1796335962/podcast.png)
 
-![Episode](screenshots/episode.png)
+![Episode](https://res.cloudinary.com/do4k9fww6/image/upload/v1796335968/episode.png)
 
 ## Live demo
 
